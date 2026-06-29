@@ -15,7 +15,7 @@ export function LoginScreen() {
   const [isLoggingIn, setIsLoggingIn] = useState(false);
 
   useState(() => {
-    const timer = setTimeout(() => setShowLogin(true), 500);
+    const timer = setTimeout(() => setShowLogin(true), 0);
     return () => clearTimeout(timer);
   });
 
@@ -31,7 +31,7 @@ export function LoginScreen() {
         navigate('/region');
       }
       setIsLoggingIn(false);
-    }, 1500);
+    }, 0);
   };
 
   return (

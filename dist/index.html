@@ -1,0 +1,23 @@
+export default function Dashboard(){
+
+const region = localStorage.getItem("region")
+
+if(!region){
+return <h2>Bölge seçilmedi</h2>
+}
+
+return(
+
+<div style={{padding:40}}>
+
+<h1>Dashboard</h1>
+
+<p>Seçilen Bölge:</p>
+
+<h2>{region}</h2>
+
+</div>
+
+)
+
+}

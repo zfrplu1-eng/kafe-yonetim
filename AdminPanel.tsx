@@ -18,13 +18,13 @@ export function RegionSelection() {
     setIsOpen(false);
     localStorage.setItem('selectedRegion', regionId);
     
-    // 3 saniye sonra dashboard'a geç
+    // Hemen dashboard'a geç
     setTimeout(() => {
       setIsTransitioning(true);
       setTimeout(() => {
         navigate('/dashboard');
-      }, 1000);
-    }, 3000);
+      }, 500);
+    }, 0);
   };
 
   return (
